@@ -238,7 +238,7 @@ importers:
         specifier: ^3.10.1
         version: 3.10.2
       svelte:
-        specifier: ^5.60.1
+        specifier: ^5.60.2
         version: 5.60.2(@typescript-eslint/types@8.75.0)
 
 packages:
