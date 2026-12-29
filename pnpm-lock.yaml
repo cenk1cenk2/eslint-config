@@ -210,7 +210,7 @@ importers:
         specifier: '>= 2'
         version: 3.24.1(eslint@10.17.0(supports-color@7.2.0))(svelte@5.63.0(@typescript-eslint/types@8.77.0))
       globals:
-        specifier: ^17.15.0
+        specifier: ^17.15.1
         version: 17.15.1
       load-tsconfig:
         specifier: ^0.2.5
@@ -219,7 +219,7 @@ importers:
         specifier: '>= 0.26.0'
         version: 1.13.0(svelte@5.63.0(@typescript-eslint/types@8.77.0))
       typescript-eslint:
-        specifier: ^8.76.0
+        specifier: ^8.77.0
         version: 8.77.0(eslint@10.17.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)
     devDependencies:
       '@cenk1cenk2/cz-cc':
